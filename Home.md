@@ -19,7 +19,7 @@ Features:
 1. Customer Service Representative and Receptionist Web Module
 2. Java client for Self-Service Ticket Dispensing Module
 3. Web based module for Digital Signage
-4. Java Based Module for Administration mode (needs to be enhanced)
+4. [Administration  Form](https://github.com/bcgov/sbc-qsystem/wiki/Administration-Form) (needs to be enhanced)
 
 
 
