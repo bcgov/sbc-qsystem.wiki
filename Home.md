@@ -16,10 +16,14 @@ Digital Signage Modes:
 2. Call: Display information and call citizen to counter when Customer Service Representative is ready.
 
 Features:
-1. Customer Service Representative and Receptionist Web Module
-2. Java client for Self-Service Ticket Dispensing Module
-3. Web based module for Digital Signage
-4. [Administration  Form](https://github.com/bcgov/sbc-qsystem/wiki/Administration-Form) (needs to be enhanced)
+1. Customer Service Representative and Receptionist Web Module (QUser)
+2. Java client for Self-Service Ticket Dispensing Module (FWelcome)
+3. Web based module for Digital Signage (QSmartboard)
+4. [Administration  Form](https://github.com/bcgov/sbc-qsystem/wiki/Administration-Form) (needs to be enhanced) (FAdmin)
+5. Reception Display (FReception) ** Needs to be enhanced and integrated with Admin Form.
+
+Not currently being used or updated:
+1. Java Client for Customer Service Representative (FClient)
 
 
 
